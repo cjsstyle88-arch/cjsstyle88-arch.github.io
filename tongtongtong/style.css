@@ -1,0 +1,33 @@
+@font-face{font-family:Galmuri;src:url(Galmuri11-Bold.woff2) format('woff2');font-display:swap}
+:root{color-scheme:light;--navy:#1b2450;--ink:#232a45;--sub:#56607f;--line:#cfd6ea;--bg:#eef2fb;--gold:#ffe066;--red:#c42f3b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header{background:var(--navy);text-align:center;padding:20px 16px}
+header img{height:72px;max-width:100%;object-fit:contain;image-rendering:pixelated;display:block;margin:auto}
+main{max-width:760px;margin:0 auto;padding:28px 20px 56px}
+h1,h2,button,.btn{font-family:Galmuri,system-ui,sans-serif;font-weight:400}
+h1{font-size:26px;line-height:1.35;margin:0 0 8px}
+h2{font-size:18px;margin:36px 0 8px}
+p,ul,ol{margin:8px 0}ul,ol{padding-left:22px}
+a{color:#2546b8}
+.t{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#e1e7f6;font-weight:600}
+.sub{color:var(--sub)}
+.fill{background:var(--gold);padding:0 5px}
+.card{background:#fff;border:2px solid var(--navy);padding:20px;margin:16px 0}
+.card h2{margin-top:0}
+label{display:block;margin:12px 0 4px;font-weight:600}
+input[type=email],input[type=password]{width:100%;font:inherit;padding:11px;border:2px solid var(--line);background:#fff;color:inherit}
+label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:16px 0}
+label.chk input{width:20px;height:20px;margin:4px 0 0;flex:none}
+button{font-size:16px;min-height:48px;padding:10px 20px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+button.go{background:var(--navy);color:#fff}button.kko{background:#fee500;color:#191600;border-color:#191600}button.del{background:var(--red);border-color:var(--red);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #5b8cff;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+#msg{min-height:1.7em;margin:12px 0 0;color:var(--red)}
+[hidden]{display:none!important}
+/* 좁은 화면에서는 표를 한 줄에 한 칸씩 쌓는다 */
+@media(max-width:700px){table,tbody,tr,td{display:block}tr:first-child{display:none}table{background:none}tr{background:#fff;border:1px solid var(--line);margin-bottom:10px;padding:10px 12px}td{border:0;padding:2px 0}td:first-child{font-weight:600}td[data-l]::before{content:attr(data-l) ": ";color:var(--sub)}}
